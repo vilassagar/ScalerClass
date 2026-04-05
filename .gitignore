@@ -1,0 +1,10 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/ClassAssigment/.vs
+/ClassAssigment/BitWiseDemo/bin/Debug/net10.0
+/ClassAssigment/BitWiseDemo/obj
+/ClassAssigment/DSA1/obj
+/ClassAssigment/DSA1ConsoleApp/obj
+/.vs

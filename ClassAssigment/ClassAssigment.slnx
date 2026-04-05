@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/BitWiseOperator/">
+    <Project Path="BitWiseDemo/BitWiseDemo.csproj" Id="36ebba30-d56c-4785-a4f0-605aa2f7d4df" />
+  </Folder>
+  <Folder Name="/DSA1/">
+    <Project Path="DSA1/DSA1Lib.csproj" />
+    <Project Path="DSA1ConsoleApp/DSA1ConsoleApp.csproj" />
+  </Folder>
+</Solution>
